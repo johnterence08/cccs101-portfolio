@@ -380,3 +380,50 @@ thead th {
         transform: none;
     }
 }
+
+/* About Page Profile Layout */
+.about-profile {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-top: 1.25rem;
+  text-align: left;
+}
+
+.about-profile img {
+  width: 220px;
+  height: 220px;
+  flex-shrink: 0;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+  border: 2px solid var(--color-border);
+}
+
+.about-bio {
+  flex: 1;
+}
+
+.profile-details {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.5rem 1.25rem;
+  margin-top: 1rem;
+}
+
+.profile-details dt {
+  font-weight: 700;
+  color: var(--color-dark);
+}
+
+@media (max-width: 768px) {
+  .about-profile {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .profile-details {
+    text-align: left;
+  }
+}
