@@ -471,6 +471,33 @@ thead th {
   cursor: pointer;
 }
 
+.contact-card {
+  max-width: 680px;
+  margin: 2rem auto 0;
+}
+
+.contact-card .contact-form {
+  max-width: 100%;
+}
+
+.contact-card input,
+.contact-card textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.contact-divider {
+  border: 0;
+  border-top: 1px solid #dbe4f0;
+  margin: 2rem 0 1.5rem;
+}
+
+.contact-card textarea {
+  resize: vertical;
+  max-width: 100%;
+  min-height: 120px;
+}
+
 /* Project Card Layout */
 .card figure {
   margin: 0.75rem 0 1rem;
