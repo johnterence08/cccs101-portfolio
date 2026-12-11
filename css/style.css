@@ -493,3 +493,16 @@ thead th {
   text-align: center;
   color: var(--color-muted, #4b5563);
 }
+
+/* Data Table in domain to fix dimension */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 1rem;
+}
+
+.data-table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+}
