@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Domains | John Terence Florese</title>
+    <title>Computing Domains | John Terence Florese</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
@@ -29,189 +29,200 @@
       </nav>
     </header>
 
-    <main id="main-content" class="container">
-      <section class="hero-section">
-        <h1>E-Portfolio Components</h1>
-        <p class="subtitle">
-          Every HTML and CSS example from the e-portfolio lesson on one page
-        </p>
-      </section>
+    <main id="main-content" class="container domains-layout">
+      <div class="domains-main">
+        <section class="hero-section">
+          <h1>Computing in Action Across Domains</h1>
+          <p>
+            Beyond writing software, computing powers real-world decisions in
+            disaster preparedness, food production, and local community
+            services.
+          </p>
+        </section>
 
-      <section class="project-group">
-        <h2>Artifact Cards</h2>
-        <div class="cards-grid">
+        <section id="applied-fields" aria-labelledby="applied-heading">
+          <h2 id="applied-heading">Applied Fields Outside Computing</h2>
+          <div class="card-grid">
+            <article class="card">
+              <h3>Disaster Response &amp; Flood Management</h3>
+              <p>
+                <strong>What computing does:</strong> Weather satellites,
+                automated river gauges, and geographic information systems (GIS)
+                process rainfall and terrain data to generate real-time flood
+                hazard maps and early warning alerts.
+              </p>
+              <p>
+                <strong>Why it matters here:</strong> In low-lying river basins
+                and coastal communities that regularly experience typhoons and
+                heavy monsoon rains, timely hazard maps help families and local
+                responders evacuate safely before floodwaters rise.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>Agriculture &amp; Rice Farming</h3>
+              <p>
+                <strong>What computing does:</strong> Mobile decision-support
+                apps track planting calendars, diagnose crop nutrient needs from
+                leaf color photos, and calculate balanced fertilizer schedules
+                for farmers.
+              </p>
+              <p>
+                <strong>Why it matters here:</strong> Local farming households
+                rely on rice harvests for their livelihood, and accessible
+                digital tools help reduce wasted fertilizer costs while
+                protecting yields against unpredictable weather.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="emerging-tech" aria-labelledby="emerging-heading">
+          <h2 id="emerging-heading">
+            Emerging Technology: Internet of Things (IoT) Sensor Networks
+          </h2>
           <article class="card">
-            <h3>Payroll Computation Flowchart</h3>
-            <p class="artifact-meta">
-              Laboratory Exercise 1 | Flowchart | Skills: sequence, input and
-              output
-            </p>
-            <figure>
-              <img
-                src="assets/images/payroll-flowchart.webp"
-                alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, subtracts deductions to get net pay, displays net pay, and ends"
-                width="800"
-                height="450"
-              />
-              <figcaption>Payroll flowchart drawn with ISO symbols.</figcaption>
-            </figure>
             <p>
-              <strong>What I did:</strong> I turned a part-time worker's payslip
-              into a flowchart, using parallelograms for input and output and
-              rectangles for the gross and net pay computations.
+              The Internet of Things (IoT) connects everyday physical sensors to
+              the internet so they can measure real-world conditions and share
+              updates automatically. In environmental monitoring, solar-powered
+              ultrasonic river gauges and rain sensors measure rising water
+              levels every few seconds without needing someone to stand in a
+              storm. Those readings travel over cellular or radio networks to a
+              central dashboard that warns nearby communities when water reaches
+              critical thresholds. Because these devices run continuously in the
+              field, they turn raw environmental measurements into fast,
+              actionable safety alerts.
             </p>
+
+            <div
+              class="table-wrapper"
+              tabindex="0"
+              role="region"
+              aria-labelledby="iot-table-caption"
+            >
+              <table class="data-table">
+                <caption id="iot-table-caption">
+                  Benefits and Risks of IoT Environmental Sensor Networks
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Evaluation Factor</th>
+                    <th scope="col">Key Benefit</th>
+                    <th scope="col">Key Risk to Manage</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Warning Speed</th>
+                    <td>
+                      Delivers continuous, near real-time water and rainfall
+                      readings during severe weather.
+                    </td>
+                    <td>
+                      Cellular tower outages during typhoons can delay sensor
+                      transmissions when alerts are needed most.
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Data Accuracy</th>
+                    <td>
+                      Eliminates manual reading errors through automated
+                      ultrasonic and rain-gauge measurements.
+                    </td>
+                    <td>
+                      Debris, silt, or uncalibrated hardware can produce false
+                      readings if stations lack regular maintenance.
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Deployment Cost</th>
+                    <td>
+                      Compact solar-powered units can monitor remote creeks
+                      without full-time staff on site.
+                    </td>
+                    <td>
+                      Initial hardware purchase, battery replacement, and
+                      vandalism protection strain small municipal budgets.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <section id="local-needs" aria-labelledby="local-heading">
+          <h2 id="local-heading">
+            Local Technology Need: Barangay Flood &amp; Evacuation Tracker
+          </h2>
+          <article class="card">
+            <h3>The need</h3>
             <p>
-              <strong>What I learned:</strong> Computing net pay before gross
-              pay gives a wrong answer, so the order of steps is part of the
-              logic.
+              During heavy rainfall, residents in flood-prone barangays often
+              rely on scattered social media posts to check which roads are
+              passable and which evacuation centers still have space.
+            </p>
+
+            <h3>Who is affected</h3>
+            <p>
+              Families living near rivers and drainage canals, daily commuters,
+              students traveling to campus, and local disaster response
+              volunteers coordinating relief and shelter capacity.
+            </p>
+
+            <h3>A computing solution</h3>
+            <p>
+              A lightweight, mobile-friendly web dashboard backed by a simple
+              database where authorized barangay officials update water-level
+              statuses, passable routes, and available shelter slots in real
+              time, paired with SMS summaries for residents with limited mobile
+              data.
+            </p>
+
+            <h3>A risk to manage</h3>
+            <p>
+              Unverified updates or unauthorized edits could spread false
+              evacuation instructions, so the system must enforce role-based
+              login authentication, timestamp every update, and keep printable
+              offline contingency sheets at barangay halls.
             </p>
           </article>
+        </section>
+      </div>
 
-          <article class="card">
-            <h3>Morning Commute Algorithm</h3>
-            <p class="artifact-meta">
-              Laboratory Exercise 1 | Pseudocode | Skills: selection,
-              decomposition
-            </p>
-            <pre><code>START
-INPUT minutesLeft, cash
-IF minutesLeft &lt; 15 AND cash &gt;= 40 THEN
-    DISPLAY "Ride a tricycle"
-ELSE IF cash &gt;= 15 THEN
-    DISPLAY "Ride a jeepney"
-ELSE
-    DISPLAY "Walk and leave earlier tomorrow"
-END IF
-END</code></pre>
-            <p>
-              <strong>What I did:</strong> I wrote pseudocode that chooses how I
-              get to campus, based on the minutes left before class and the cash
-              in my wallet.
-            </p>
-            <p>
-              <strong>What I learned:</strong> The order of the conditions
-              matters. If the jeepney check came first, the tricycle branch
-              would never run.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="project-group">
-        <h2>Reflection Block</h2>
-        <article class="reflection">
-          <h3>The Farm Drone Case Study</h3>
-          <p class="artifact-meta">Laboratory Exercise 5 | Ethics case study</p>
-          <p>
-            <strong>What happened:</strong> My group analyzed a company whose
-            crop-monitoring drones also filmed backyards and trained face
-            recognition without consent. I mapped the stakeholders and matched
-            each problem to the ACM Code of Ethics.
-          </p>
-          <p>
-            <strong>So what:</strong> I first thought the drones were fine
-            because they saved farmers money. The case showed me that a useful
-            system can still cause harm when the people it records are never
-            asked.
-          </p>
-          <p>
-            <strong>Now what:</strong> Before I build any app that collects
-            data, I will write down what data it needs, and leave out the rest.
-          </p>
-        </article>
-      </section>
-
-      <section class="project-group">
-        <h2>Domain Card and Accessible Table</h2>
-        <div class="cards-grid">
-          <article class="card">
-            <h3>Disaster Risk Reduction: Flood Warnings</h3>
-            <p class="artifact-meta">Field 2 | Environmental computing</p>
-            <p>
-              <strong>What computing does:</strong> River level sensors and rain
-              gauges send readings to a server, which compares them with alert
-              thresholds and sends SMS warnings.
-            </p>
-            <p>
-              <strong>Why it matters here:</strong> Towns in the Bicol River
-              basin get earlier warnings, so families in low-lying areas can
-              evacuate before the water rises.
-            </p>
-          </article>
-        </div>
-        <div
-          class="table-wrap"
-          tabindex="0"
-          role="region"
-          aria-labelledby="llm-table-caption"
-        >
-          <table>
-            <caption id="llm-table-caption">
-              One benefit and one risk of Large Language Models
-            </caption>
-            <thead>
-              <tr>
-                <th scope="col">Aspect</th>
-                <th scope="col">Example</th>
-                <th scope="col">What a responsible user does</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Benefit</th>
-                <td>
-                  Explains a hard idea, such as Flexbox axes, in simpler words
-                  and with new examples until it makes sense.
-                </td>
-                <td>Uses it as a tutor, then writes the code alone.</td>
-              </tr>
-              <tr>
-                <th scope="row">Risk</th>
-                <td>
-                  Hallucination: it can invent facts, sources, or code functions
-                  that do not exist.
-                </td>
-                <td>
-                  Checks every claim against a trusted source before using it.
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <aside class="quick-facts">
-        <h2>Sources</h2>
-        <ul class="source-list">
+      <aside class="domains-sidebar" aria-labelledby="sources-heading">
+        <h2 id="sources-heading">Sources &amp; Further Reading</h2>
+        <ul>
           <li>
+            UP Resilience Institute &mdash;
             <a
-              href="https://www.pagasa.dost.gov.ph/"
+              href="https://noah.up.edu.ph/know-your-hazards"
               target="_blank"
               rel="noopener noreferrer"
-              >PAGASA: weather and flood information</a
+              ><cite>Project NOAH: Know Your Hazards</cite></a
             >
+            (interactive flood, landslide, and storm surge hazard mapping)
           </li>
           <li>
+            DOST-ASTI &mdash;
             <a
-              href="https://doh.gov.ph/"
+              href="https://philsensors.asti.dost.gov.ph/"
               target="_blank"
               rel="noopener noreferrer"
-              >Department of Health</a
+              ><cite>PhilSensors Real-Time Monitoring</cite></a
             >
+            (nationwide automated rain gauge and water-level sensor network)
           </li>
           <li>
+            Philippine Rice Research Institute &mdash;
             <a
-              href="https://privacy.gov.ph/"
+              href="https://www.philrice.gov.ph/rice-apps/"
               target="_blank"
               rel="noopener noreferrer"
-              >National Privacy Commission</a
+              ><cite>DA-PhilRice Digital Rice Apps</cite></a
             >
-          </li>
-          <li>
-            <cite
-              >Applied Computing Domains, Emerging Technologies, and
-              Professional Ethics</cite
-            >, CCCS 101 lesson
+            (mobile crop management and nutrient diagnostic tools for farmers)
           </li>
         </ul>
       </aside>
