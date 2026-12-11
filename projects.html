@@ -30,16 +30,19 @@
     </header>
 
     <main id="main-content" class="container">
+      <section class="hero-section">
+        <h1>My Created Projects</h1>
+      </section>
       <section class="project-group">
         <h2>Project 1: Retail Checkout &amp; VAT System (Flowchart)</h2>
         <article class="card">
           <h3>Shopping Cart Checkout Flowchart</h3>
           <figure>
             <img
-              src="assets/images/computational-shopping-tax.jpg"
-              alt="ANSI/ISO flowchart showing three item inputs, subtotal and 12 percent tax calculation, discount decision diamond, and itemized output"
-              width="1123"
-              height="1151"
+              src="assets/images/projects-computational-thinking-shopping-tax.webp"
+              alt="ANSI/ISO flowchart showing shopping tax"
+              width="1536"
+              height="1024"
             />
             <figcaption>
               ANSI/ISO flowchart mapping item subtotaling, 12% tax computation,
@@ -73,10 +76,10 @@
           <h3>Tiered Water Bill Pseudocode</h3>
           <figure>
             <img
-              src="assets/images/computational-waterbill.png"
-              alt="Pseudocode computing tiered water consumption rates, service charge, optional 10 percent discount, and total bill"
-              width="800"
-              height="800"
+              src="assets/images/projects-computational-thinking-waterbill.webp"
+              alt="Pseudocode of waterbill calculator project"
+              width="1123"
+              height="1115"
             />
             <figcaption>
               Pseudocode for calculating tiered water consumption charges and
@@ -102,15 +105,171 @@
           </p>
         </article>
       </section>
+
+      <section class="project-group">
+        <h2>Project 3: Student Information System (Python CLI)</h2>
+        <article class="card">
+          <h3>Menu-Driven Student Record Manager</h3>
+          <figure>
+            <img
+              src="assets/images/projects-system-cli-student-information-system.webp"
+              alt="Command-line report showing STUDENT INFORMATION system"
+              width="801"
+              height="875"
+            />
+            <figcaption>
+              Interactive terminal menu and aligned student directory output
+              showing name, age, and academic program.
+            </figcaption>
+          </figure>
+          <p>
+            <strong>Problem &amp; Goal:</strong> Organize basic student
+            enrollment entries—name, age, and degree program—through a clean,
+            repeatable console interface without external libraries.
+          </p>
+          <p>
+            <strong>Technical Implementation:</strong> Implemented a loop-driven
+            menu in Python with input validation, structured list/dictionary
+            storage, record lookup, and formatted column output.
+          </p>
+          <p>
+            <strong>Outcome:</strong> Enabled fast addition, tabular listing,
+            and searching of student records during interactive terminal
+            sessions.
+          </p>
+        </article>
+      </section>
+
+      <section class="project-group">
+        <h2>Project 4: CSPC Found It — Lost &amp; Found CLI System</h2>
+        <article class="card">
+          <h3>Multi-User Campus Lost &amp; Found Terminal Application</h3>
+          <figure>
+            <img
+              src="assets/images/projects-system-cli-lost-found.webp"
+              alt="Command-line report showing CSPC FOUND IT system"
+              width="2048"
+              height="605"
+            />
+            <figcaption>
+              Command-line dashboard and formatted item records table in CSPC
+              Found It.
+            </figcaption>
+          </figure>
+          <p>
+            <strong>Problem &amp; Goal:</strong> Manual campus lost-and-found
+            logbooks are difficult to search and verify. I built a multi-user
+            Python command-line application to record, search, and track lost
+            and found items with separate workflows for students and
+            administrators.
+          </p>
+          <p>
+            <strong>Technical Implementation:</strong> Built using Python
+            standard library modules (<code>csv</code>, <code>hashlib</code>,
+            <code>hmac</code>, <code>uuid</code>, <code>pathlib</code>, and
+            <code>zoneinfo</code>) with PBKDF2-HMAC-SHA256 password hashing, CSV
+            record persistence, and <code>Asia/Manila</code> activity logging.
+          </p>
+          <p>
+            <strong>Outcome:</strong> Delivered reliable account sign-up and
+            sign-in, item posting, keyword search, tabular record viewing, and
+            claim status tracking.
+          </p>
+        </article>
+      </section>
+
+      <section class="project-group">
+        <h2>Project 5: IPv4 Address &amp; Subnet Calculator (Python CLI)</h2>
+        <article class="card">
+          <h3>CIDR Network &amp; Host Range Diagnostic Tool</h3>
+          <figure>
+            <img
+              src="assets/images/projects-networking-ip-address-subnet-calculator.webp"
+              alt="Command-line report showing IPv4 Address & Subnet Calculator system"
+              width="576"
+              height="443"
+            />
+            <figcaption>
+              Subnet calculation summary displaying network ID, dotted-decimal
+              mask, broadcast address, and usable host count for a /24 CIDR
+              block.
+            </figcaption>
+          </figure>
+          <p>
+            <strong>Problem &amp; Goal:</strong> Manual binary subnetting for
+            IPv4 CIDR blocks is time-consuming and error-prone during networking
+            exercises. I created a console tool that instantly derives subnet
+            boundaries from any IPv4 CIDR input.
+          </p>
+          <p>
+            <strong>Technical Implementation:</strong> Used Python's standard
+            <code>ipaddress</code>
+            module to parse CIDR notation and compute the network address,
+            subnet mask, broadcast address, total address count, and usable host
+            capacity.
+          </p>
+          <p>
+            <strong>Outcome:</strong> Streamlined IPv4 subnet verification with
+            clean, structured terminal readouts.
+          </p>
+        </article>
+      </section>
+
+      <section class="project-group">
+        <h2>
+          Project 6: Salted Password Sign-Up &amp; Sign-In System (Python CLI)
+        </h2>
+        <article class="card">
+          <h3>
+            Cryptographic User Registration &amp; Authentication Prototype
+          </h3>
+          <figure>
+            <img
+              src="assets/images/projects-cybersecurity-signin-signup-system.webp"
+              alt="Command-line report showing Sign-Up and Sign-In system"
+              width="1001"
+              height="649"
+            />
+            <figcaption>
+              Command-line registration output displaying unique UUID
+              assignment, random cryptographic salt, and derived password hash.
+            </figcaption>
+          </figure>
+          <p>
+            <strong>Problem &amp; Goal:</strong> Storing plaintext or unsalted
+            passwords leaves user accounts vulnerable to credential leaks and
+            rainbow-table attacks. I built a standalone Python authentication
+            utility to enforce password confirmation and generate unique salted
+            hashes per user.
+          </p>
+          <p>
+            <strong>Technical Implementation:</strong> Implemented with Python's
+            built-in <code>hashlib</code> and <code>uuid</code> modules using
+            PBKDF2-HMAC-SHA256 key derivation with a unique random salt for
+            every registered account.
+          </p>
+          <p>
+            <strong>Outcome:</strong> Verified secure credential generation and
+            constant-time login verification without relying on third-party
+            packages.
+          </p>
+        </article>
+      </section>
     </main>
 
     <footer class="site-footer">
       <p>
-        &copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua,
-        Camarines Sur.
+        &copy; 2026 John Terence Cedron Florese | Camarines Sur Polytechnic
+        Colleges.
       </p>
       <p>
-        Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.
+        Aspiring Software Developer &bull;
+        <a
+          href="https://github.com/johnterence08"
+          target="_blank"
+          rel="noopener noreferrer"
+          >GitHub</a
+        >
       </p>
     </footer>
   </body>
