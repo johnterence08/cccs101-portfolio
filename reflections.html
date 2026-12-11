@@ -29,191 +29,96 @@
       </nav>
     </header>
 
-    <main id="main-content" class="container">
-      <section class="hero-section">
-        <h1>E-Portfolio Components</h1>
-        <p class="subtitle">
-          Every HTML and CSS example from the e-portfolio lesson on one page
-        </p>
-      </section>
+    <main id="main-content" class="container domains-layout">
+      <div class="domains-main">
+        <section class="hero-section">
+          <h1>Course Reflections</h1>
+          <p>
+            Personal reflections on responsible AI use, digital citizenship, and
+            my growth in web development during CCCS 101.
+          </p>
+        </section>
 
-      <section class="project-group">
-        <h2>Artifact Cards</h2>
-        <div class="cards-grid">
-          <article class="card">
-            <h3>Payroll Computation Flowchart</h3>
-            <p class="artifact-meta">
-              Laboratory Exercise 1 | Flowchart | Skills: sequence, input and
-              output
-            </p>
-            <figure>
-              <img
-                src="assets/images/payroll-flowchart.webp"
-                alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, subtracts deductions to get net pay, displays net pay, and ends"
-                width="800"
-                height="450"
-              />
-              <figcaption>Payroll flowchart drawn with ISO symbols.</figcaption>
-            </figure>
+        <section id="digital-citizenship" aria-labelledby="citizenship-heading">
+          <h2 id="citizenship-heading">
+            1. Computing Ethics &ndash; Use of AI Tools
+          </h2>
+          <article class="card reflection">
+            <h3>Treating AI as a Learning Assistant</h3>
             <p>
-              <strong>What I did:</strong> I turned a part-time worker's payslip
-              into a flowchart, using parallelograms for input and output and
-              rectangles for the gross and net pay computations.
+              <strong>What?</strong> I used AI tools to help me understand
+              programming concepts and complete some coursework, as AI helped
+              explain unfamiliar topics and provide examples.
             </p>
             <p>
-              <strong>What I learned:</strong> Computing net pay before gross
-              pay gives a wrong answer, so the order of steps is part of the
-              logic.
+              <strong>So What?</strong> I realized that AI can make learning
+              easier, especially when I encounter difficult concepts. However,
+              relying entirely on AI without understanding the answers can
+              affect my learning, and I learned that using AI responsibly means
+              treating it as a learning assistant, not a replacement for my own
+              thinking.
+            </p>
+            <p>
+              <strong>Now What?</strong> I will use AI to clarify concepts and
+              guide my learning, and I will make sure I understand and verify
+              the information before using it in my schoolwork.
             </p>
           </article>
+        </section>
 
-          <article class="card">
-            <h3>Morning Commute Algorithm</h3>
-            <p class="artifact-meta">
-              Laboratory Exercise 1 | Pseudocode | Skills: selection,
-              decomposition
-            </p>
-            <pre><code>START
-INPUT minutesLeft, cash
-IF minutesLeft &lt; 15 AND cash &gt;= 40 THEN
-    DISPLAY "Ride a tricycle"
-ELSE IF cash &gt;= 15 THEN
-    DISPLAY "Ride a jeepney"
-ELSE
-    DISPLAY "Walk and leave earlier tomorrow"
-END IF
-END</code></pre>
+        <section id="growth" aria-labelledby="growth-heading">
+          <h2 id="growth-heading">
+            2. Personal Growth &ndash; Understanding CSS
+          </h2>
+          <article class="card reflection">
+            <h3>Building Confidence in Web Styling</h3>
             <p>
-              <strong>What I did:</strong> I wrote pseudocode that chooses how I
-              get to campus, based on the minutes left before class and the cash
-              in my wallet.
+              <strong>What?</strong> One of my biggest challenges during the
+              course was understanding CSS, because I initially had a hard time
+              understanding its properties, selectors, and how they affect the
+              appearance of an HTML page.
             </p>
             <p>
-              <strong>What I learned:</strong> The order of the conditions
-              matters. If the jeepney check came first, the tricycle branch
-              would never run.
+              <strong>So What?</strong> This experience taught me that learning
+              web development requires patience and practice. I realized that
+              understanding how CSS works takes time, especially when I am still
+              learning the basics, so even when I struggled, I continued trying
+              to understand the lessons.
+            </p>
+            <p>
+              <strong>Now What?</strong> I will continue practicing HTML and CSS
+              by experimenting with different CSS properties and creating simple
+              web pages to improve my skills, as I want to become more confident
+              in designing websites.
             </p>
           </article>
-        </div>
-      </section>
+        </section>
+      </div>
 
-      <section class="project-group">
-        <h2>Reflection Block</h2>
-        <article class="reflection">
-          <h3>The Farm Drone Case Study</h3>
-          <p class="artifact-meta">Laboratory Exercise 5 | Ethics case study</p>
-          <p>
-            <strong>What happened:</strong> My group analyzed a company whose
-            crop-monitoring drones also filmed backyards and trained face
-            recognition without consent. I mapped the stakeholders and matched
-            each problem to the ACM Code of Ethics.
-          </p>
-          <p>
-            <strong>So what:</strong> I first thought the drones were fine
-            because they saved farmers money. The case showed me that a useful
-            system can still cause harm when the people it records are never
-            asked.
-          </p>
-          <p>
-            <strong>Now what:</strong> Before I build any app that collects
-            data, I will write down what data it needs, and leave out the rest.
-          </p>
-        </article>
-      </section>
-
-      <section class="project-group">
-        <h2>Domain Card and Accessible Table</h2>
-        <div class="cards-grid">
-          <article class="card">
-            <h3>Disaster Risk Reduction: Flood Warnings</h3>
-            <p class="artifact-meta">Field 2 | Environmental computing</p>
-            <p>
-              <strong>What computing does:</strong> River level sensors and rain
-              gauges send readings to a server, which compares them with alert
-              thresholds and sends SMS warnings.
-            </p>
-            <p>
-              <strong>Why it matters here:</strong> Towns in the Bicol River
-              basin get earlier warnings, so families in low-lying areas can
-              evacuate before the water rises.
-            </p>
-          </article>
-        </div>
-        <div
-          class="table-wrap"
-          tabindex="0"
-          role="region"
-          aria-labelledby="llm-table-caption"
-        >
-          <table>
-            <caption id="llm-table-caption">
-              One benefit and one risk of Large Language Models
-            </caption>
-            <thead>
-              <tr>
-                <th scope="col">Aspect</th>
-                <th scope="col">Example</th>
-                <th scope="col">What a responsible user does</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Benefit</th>
-                <td>
-                  Explains a hard idea, such as Flexbox axes, in simpler words
-                  and with new examples until it makes sense.
-                </td>
-                <td>Uses it as a tutor, then writes the code alone.</td>
-              </tr>
-              <tr>
-                <th scope="row">Risk</th>
-                <td>
-                  Hallucination: it can invent facts, sources, or code functions
-                  that do not exist.
-                </td>
-                <td>
-                  Checks every claim against a trusted source before using it.
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <aside class="quick-facts">
-        <h2>Sources</h2>
-        <ul class="source-list">
+      <aside class="domains-sidebar" aria-labelledby="commitments-heading">
+        <h2 id="commitments-heading">My Digital Citizenship Commitments</h2>
+        <ol>
           <li>
-            <a
-              href="https://www.pagasa.dost.gov.ph/"
-              target="_blank"
-              rel="noopener noreferrer"
-              >PAGASA: weather and flood information</a
-            >
+            <strong>Responsible Use of AI</strong> &ndash; I will use AI tools
+            responsibly as learning assistants and make sure I understand the
+            information before applying it to my schoolwork.
           </li>
           <li>
-            <a
-              href="https://doh.gov.ph/"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Department of Health</a
-            >
+            <strong>Protecting My Privacy</strong> &ndash; I will avoid sharing
+            personal information, passwords, and sensitive data on unfamiliar
+            websites and online platforms.
           </li>
           <li>
-            <a
-              href="https://privacy.gov.ph/"
-              target="_blank"
-              rel="noopener noreferrer"
-              >National Privacy Commission</a
-            >
+            <strong>Respectful Online Communication</strong> &ndash; I will
+            communicate respectfully online, respect different opinions, and
+            think before posting or commenting.
           </li>
           <li>
-            <cite
-              >Applied Computing Domains, Emerging Technologies, and
-              Professional Ethics</cite
-            >, CCCS 101 lesson
+            <strong>Verify Before Sharing</strong> &ndash; I will check the
+            accuracy and credibility of information before believing it or
+            sharing it with others.
           </li>
-        </ul>
+        </ol>
       </aside>
     </main>
 
