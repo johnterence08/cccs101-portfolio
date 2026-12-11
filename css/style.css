@@ -64,7 +64,7 @@ body {
 .logo a {
   font-size: 1.25rem;
   font-weight: 700;
-  color: #1e3a8a;
+  color: var(--color-primary);
   text-decoration: none;
 }
 
@@ -83,12 +83,12 @@ body {
 
 .nav-links a:hover,
 .nav-links a:focus {
-  color: #1e3a8a;
+  color: var(--color-primary);
 }
 
 .nav-links a.active {
-  color: #1e3a8a;
-  border-bottom: 2px solid #1e3a8a;
+  color: var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
   padding-bottom: 0.25rem;
 }
 
@@ -148,7 +148,7 @@ body {
 
 .card h3 {
   font-size: 1.25rem;
-  color: #1e3a8a;
+  color: var(--color-primary);
   margin-bottom: 0.75rem;
 }
 
@@ -160,7 +160,7 @@ body {
 
 .btn {
   display: inline-block;
-  color: #1e3a8a;
+  color: var(--color-primary);
   text-decoration: none;
   font-weight: 600;
   font-size: 0.9rem;
@@ -457,6 +457,13 @@ thead th {
   font: inherit;
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 1px;
+  border-color: var(--color-primary);
 }
 
 .btn-submit {
